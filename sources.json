@@ -1,0 +1,11 @@
+{
+  "name": "dartvel",
+  "version": "3.50.5",
+  "systems": {
+    "x86_64-linux": {
+      "file": "dartvel-3.50.5-x86_64-linux.tar.gz",
+      "hash": "sha256-5pjvBNXBh+U2QUM+F9JbFM7yPGsL1/Tfuryiv+oZWyU=",
+      "url": "https://dl.dartvel.dev/releases/v3.50.5/dartvel-3.50.5-x86_64-linux.tar.gz"
+    }
+  }
+}
