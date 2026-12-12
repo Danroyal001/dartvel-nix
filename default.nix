@@ -47,7 +47,7 @@ stdenv.mkDerivation {
       free = false;
     };
     mainProgram = "dartvel";
-    platforms = [ "x86_64-linux" ];
+    platforms = [ "aarch64-linux" "x86_64-linux" ];
     sourceProvenance = [ lib.sourceTypes.binaryNativeCode ];
   };
 }

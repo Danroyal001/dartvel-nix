@@ -6,7 +6,7 @@
 
   outputs = { self, nixpkgs }:
     let
-      systems = [ "x86_64-linux" ];
+      systems = [ "aarch64-linux" "x86_64-linux" ];
       # dartvel is under a source-available licence that Nix counts as
       # unfree. Allowed here for this one package, so building it needs no
       # global allowUnfree.
