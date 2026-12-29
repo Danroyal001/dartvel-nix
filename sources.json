@@ -1,16 +1,16 @@
 {
   "name": "dartvel",
-  "version": "3.50.12",
+  "version": "3.50.13",
   "systems": {
     "aarch64-linux": {
-      "file": "dartvel-3.50.12-aarch64-linux.tar.gz",
-      "hash": "sha256-/C20npKgh8iMVamzDptO7sJx4XuuwErwjzvjUFVbq0E=",
-      "url": "https://dl.dartvel.dev/releases/v3.50.12/dartvel-3.50.12-aarch64-linux.tar.gz"
+      "file": "dartvel-3.50.13-aarch64-linux.tar.gz",
+      "hash": "sha256-zRgawYwDEZoMc4r+YGhtyINer6QsLfkxC3uJMam4OAE=",
+      "url": "https://dl.dartvel.dev/releases/v3.50.13/dartvel-3.50.13-aarch64-linux.tar.gz"
     },
     "x86_64-linux": {
-      "file": "dartvel-3.50.12-x86_64-linux.tar.gz",
-      "hash": "sha256-jI/RpF0a7QqeSgeRs80esemqojMQLB3hsirMeP4pgCE=",
-      "url": "https://dl.dartvel.dev/releases/v3.50.12/dartvel-3.50.12-x86_64-linux.tar.gz"
+      "file": "dartvel-3.50.13-x86_64-linux.tar.gz",
+      "hash": "sha256-6D3N3KEl8baCpJAPE2PDZo1hNSq+LyBsEvGhHvRSPeM=",
+      "url": "https://dl.dartvel.dev/releases/v3.50.13/dartvel-3.50.13-x86_64-linux.tar.gz"
     }
   }
 }
