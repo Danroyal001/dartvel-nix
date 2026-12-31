@@ -38,7 +38,7 @@ stdenv.mkDerivation {
 
   meta = {
     description = "Dartvel command line";
-    longDescription = "Dartvel is a batteries-included, AI-native full-stack application platform built around Flutter. This package is its command line: create, build, run and deploy Dartvel apps.\n\nRunning the command does not need Flutter or Dart. Building an app does need Flutter, for whichever target you build; Dartvel installs the toolchains it needs under ~/.dartvel when you ask it to.";
+    longDescription = "Dartvel is an AI-native, full-stack app platform for Flutter. This package is its command line: create, build, run and deploy Dartvel apps.\n\nRunning the command does not need Flutter or Dart. Building an app does need Flutter, for whichever target you build; Dartvel installs the toolchains it needs under ~/.dartvel when you ask it to.";
     homepage = "https://dartvel.dev";
     license = {
       shortName = "FSL-1.1-MIT";
